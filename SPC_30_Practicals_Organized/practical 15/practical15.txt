@@ -1,0 +1,14 @@
+File: practical15.c
+Experiment 15 - Armstrong Number Checker
+Topic: Digit Counting, math.h (pow) & Loops
+
+Aim:
+In this program, I checked whether a given integer is an Armstrong number (equal to the sum of its digits each raised to the power of the total number of digits).
+
+What I Did:
+1. First, I counted how many digits the input number has using a loop that divides temp by 10 until it reaches 0.
+2. In a second loop, I extracted each digit with temp % 10 and added pow(rem, digits) from <math.h> to sum.
+3. Finally, I compared (int)sum == original to display whether the number is an Armstrong number.
+
+What I Learned:
+Counting digits first allows the Armstrong check to work for numbers of any length (3-digit, 4-digit, etc.), not just 3-digit numbers.

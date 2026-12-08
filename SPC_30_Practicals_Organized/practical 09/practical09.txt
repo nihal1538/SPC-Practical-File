@@ -1,0 +1,13 @@
+File: practical09.c
+Experiment 9 - Student Percentage & Grade Calculator
+Topic: if-else-if Ladder
+
+Aim:
+In this program, I calculated a student's overall percentage across five subjects and assigned a letter grade using an if-else-if ladder.
+
+What I Did:
+1. I read marks for 5 subjects (m1 to m5) and calculated the average percentage pct = (m1 + m2 + m3 + m4 + m5) / 5.0.
+2. I used an if-else-if ladder checking from highest to lowest thresholds (>= 90 for O, >= 80 for A+, >= 70 for A, >= 60 for B, >= 50 for C, and else F).
+
+What I Learned:
+Ordering conditions from highest to lowest in an if-else-if ladder ensures each percentage falls into the exact right grade bracket.

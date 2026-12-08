@@ -1,0 +1,14 @@
+File: practical22.c
+Experiment 22 - Matrix Addition (2D Arrays)
+Topic: 2D Arrays & Nested Row-Column Loops
+
+Aim:
+In this program, I read two matrices of the same dimensions and calculated their element-wise sum.
+
+What I Did:
+1. I declared three 2D arrays a[10][10], b[10][10], and sum[10][10], and read the number of rows r and columns c.
+2. Using nested for loops (outer loop for rows i, inner loop for columns j), I read values into Matrix A and Matrix B.
+3. In a third nested loop, I computed sum[i][j] = a[i][j] + b[i][j] and printed the resulting matrix formatted with tabs (\t).
+
+What I Learned:
+2D arrays map naturally to rows and columns using nested loops, and tab characters keep matrix output neatly aligned.

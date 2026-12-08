@@ -1,0 +1,14 @@
+File: practical17.c
+Experiment 17 - Factorial & GCD using Recursion
+Topic: Recursive Functions & Base Cases
+
+Aim:
+My aim here was to implement two classic recursive functions: calculating the factorial of a number and finding the Greatest Common Divisor (GCD) of two integers.
+
+What I Did:
+1. For factorial(int n), I set the base case if (n <= 1) return 1; and returned n * factorial(n - 1) otherwise.
+2. For gcd(int a, int b), I used Euclid's algorithm with base case if (b == 0) return a; and recursive call gcd(b, a % b).
+3. In main(), I tested both functions with user inputs and printed their outputs.
+
+What I Learned:
+Every recursive function needs a clear base case to stop calling itself, and Euclid's recursive formula computes GCD in just a few lines.

@@ -1,0 +1,14 @@
+File: practical11.c
+Experiment 11 - Sum of Natural Numbers & Factorial
+Topic: for Loop & Accumulator Variables
+
+Aim:
+I wrote this program to compute both the sum of the first N natural numbers and the factorial of N in a single loop.
+
+What I Did:
+1. I initialized sum = 0 and fact = 1 (using unsigned long long so larger factorials fit without overflowing quickly).
+2. Using a for loop running from i = 1 to n, I added i to sum (sum += i) and multiplied fact by i (fact *= i) in each iteration.
+3. After the loop finished, I printed both results.
+
+What I Learned:
+Accumulator variables must be initialized properly before a loop (0 for addition, 1 for multiplication), and unsigned long long gives extra range for factorial calculations.

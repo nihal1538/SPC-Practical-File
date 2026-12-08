@@ -1,0 +1,13 @@
+File: practical29.c
+Experiment 29 - Memory Size Comparison: Structure vs. Union
+Topic: struct vs. union Memory Allocation & sizeof Operator
+
+Aim:
+I created this program to compare how much memory a structure occupies versus a union with the exact same members.
+
+What I Did:
+1. I defined struct SampleStruct and union SampleUnion, both containing an int id, a float score, and a char grade.
+2. Using sizeof() with the %zu format specifier, I printed the byte size of both types side by side.
+
+What I Learned:
+A structure allocates separate memory for all its members (plus alignment padding), whereas a union shares the same memory block among all members, so its size equals its largest member.

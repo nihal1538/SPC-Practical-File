@@ -1,0 +1,14 @@
+File: practical02.c
+Experiment 2 - Basic Arithmetic Calculator
+Topic: Arithmetic Operators, Type Casting & Division-by-Zero Check
+
+Aim:
+I wrote this program to perform addition, subtraction, multiplication, division, and modulus operations on two integers entered by the user.
+
+What I Did:
+1. I read two integer variables a and b using scanf("%d %d", &a, &b).
+2. I calculated and printed the sum, difference, and product directly using +, -, and * operators.
+3. Before doing division and modulus, I added an if (b != 0) check so the program does not crash on division by zero, and type-casted (float)a / b to get a decimal quotient instead of integer division.
+
+What I Learned:
+In C, dividing two integers truncates the decimal part unless one operand is type-casted to float, and checking for zero before dividing prevents runtime errors.

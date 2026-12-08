@@ -1,0 +1,14 @@
+File: practical06.c
+Experiment 6 - Even or Odd Number Check
+Topic: if-else Statement & Ternary Conditional Operator (? :)
+
+Aim:
+I wrote this program to check whether a given integer is even or odd using both standard if-else statements and the ternary operator.
+
+What I Did:
+1. I took an integer num from the user and checked the remainder when divided by 2 using the modulus operator (num % 2 == 0).
+2. First, I printed whether the number is Even or Odd using a regular if-else block.
+3. Next, I wrote the exact same check in a single line inside printf using the ternary operator (num % 2 == 0) ? "Even" : "Odd".
+
+What I Learned:
+The modulus operator % easily tests divisibility, and the ternary operator is a neat shorthand for simple two-way if-else conditions.

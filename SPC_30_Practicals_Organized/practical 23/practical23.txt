@@ -1,0 +1,14 @@
+File: practical23.c
+Experiment 23 - Matrix Multiplication
+Topic: 2D Array Dot-Product Logic & Dimension Validation
+
+Aim:
+I created a C program to multiply two matrices after verifying that their dimensions are compatible for multiplication.
+
+What I Did:
+1. I read rows and columns for Matrix A (r1, c1) and Matrix B (r2, c2), and checked if (c1 != r2) to stop early if multiplication is not possible.
+2. I initialized the result matrix res[10][10] = {0} and used three nested loops (i, j, k) to accumulate res[i][j] += a[i][k] * b[k][j].
+3. Finally, I printed the product matrix of size r1 x c2.
+
+What I Learned:
+Matrix multiplication requires the columns of the first matrix to match the rows of the second (c1 == r2), and initializing the result matrix to zero is crucial before accumulating products.

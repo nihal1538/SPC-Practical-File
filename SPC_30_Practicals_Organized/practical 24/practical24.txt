@@ -1,0 +1,14 @@
+File: practical24.c
+Experiment 24 - String Length & Concatenation without Built-in Functions
+Topic: Character Arrays, Null Terminator ('\0') & Custom String Functions
+
+Aim:
+My goal was to write my own functions to find the length of a string and concatenate two strings without using <string.h>.
+
+What I Did:
+1. In strLen(char s[]), I counted characters using a while loop until reaching the null terminator '\0'.
+2. In strConcat(char d[], char s[]), I started at the end of the destination string (index strLen(d)) and copied each character from s until '\0', then added '\0' at the end.
+3. I tested both functions in main() using "Chitkara " and "University".
+
+What I Learned:
+Strings in C are just character arrays ending with '\0', and remembering to append '\0' after manual concatenation prevents garbage characters from printing.

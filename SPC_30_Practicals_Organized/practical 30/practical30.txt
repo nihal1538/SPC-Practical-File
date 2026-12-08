@@ -1,0 +1,13 @@
+File: practical30.c
+Experiment 30 - File Handling: Writing & Reading Student Data
+Topic: FILE Pointers, fopen(), fprintf(), fscanf() & fclose()
+
+Aim:
+In this final practical, I practiced creating a text file, writing student data to it, and reading that data back into my C program.
+
+What I Did:
+1. I opened "student_data.txt" in write mode ("w") using fopen(), checked that fp != NULL, wrote "Nihal 95" using fprintf(), and closed the file with fclose().
+2. Next, I reopened the same file in read mode ("r"), read the name and marks back using fscanf(), displayed them on the screen, and closed the file.
+
+What I Learned:
+File handling in C requires opening a file in the right mode ("w" or "r"), checking for NULL pointers, and always closing the file with fclose() so data is saved properly.

@@ -1,0 +1,14 @@
+File: practical19.c
+Experiment 19 - Array Sum, Average, Maximum & Minimum
+Topic: 1D Arrays & Linear Traversal
+
+Aim:
+In this practical, I read N numbers into a 1D array and found their total sum, average, largest element, and smallest element.
+
+What I Did:
+1. I stored the user's elements in arr[100] using a for loop.
+2. I initialized sum = 0 and set both max and min to the first element arr[0].
+3. As I looped through the array, I added each element to sum and updated max and min whenever a larger or smaller value was found.
+
+What I Learned:
+Initializing max and min with arr[0] instead of 0 ensures the logic works properly even when the array contains negative numbers.

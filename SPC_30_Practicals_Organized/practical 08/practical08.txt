@@ -1,0 +1,14 @@
+File: practical08.c
+Experiment 8 - Leap Year Checker
+Topic: Logical Operators (&&, ||) & Relational Conditions
+
+Aim:
+I wrote this program to check whether a given calendar year is a leap year or not.
+
+What I Did:
+1. I read a year from the user using scanf("%d", &year).
+2. I combined the leap-year rules into a single if condition: divisible by 4 AND not divisible by 100, OR divisible by 400 ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)).
+3. Based on the result, I printed whether the year is a leap year.
+
+What I Learned:
+Century years like 1900 are not leap years unless divisible by 400, so combining && and || with parentheses ensures all edge cases are handled accurately.

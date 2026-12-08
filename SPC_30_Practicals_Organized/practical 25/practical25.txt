@@ -1,0 +1,14 @@
+File: practical25.c
+Experiment 25 - Vowel/Consonant Counter & String Palindrome Check
+Topic: String Traversal, <ctype.h> & Two-End Character Comparison
+
+Aim:
+I wrote this program to count the number of vowels and consonants in a string and check whether the string is a palindrome.
+
+What I Did:
+1. I read a word into str[100] and found its length with strlen(str).
+2. Looping from i = 0 to len - 1, I converted each character to lowercase with tolower() and checked if it was a vowel (a, e, i, o, u) or a consonant.
+3. In the same loop, I compared str[i] with str[len - 1 - i] and set isPal = 0 if any pair mismatched.
+
+What I Learned:
+Converting characters with tolower() avoids writing duplicate uppercase/lowercase checks, and comparing characters from both ends checks palindromes in a single pass.

@@ -1,0 +1,13 @@
+File: practical26.c
+Experiment 26 - Accessing Array Elements via Pointer Arithmetic
+Topic: Pointers, Array Decay & Memory Addresses (%p)
+
+Aim:
+In this program, I accessed both the values and memory addresses of array elements using pointer arithmetic instead of array indexing.
+
+What I Did:
+1. I initialized an integer array arr[5] = {15, 25, 35, 45, 55} and assigned its base address to int *ptr = arr.
+2. Inside a loop, I dereferenced *(ptr + i) to read each value and printed (void *)(ptr + i) using %p to see its memory address.
+
+What I Learned:
+Adding i to an int pointer automatically advances the memory address by i * sizeof(int) bytes, showing how arrays and pointers work closely together in C.

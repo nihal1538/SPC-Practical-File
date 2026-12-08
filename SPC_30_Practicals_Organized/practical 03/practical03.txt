@@ -1,0 +1,14 @@
+File: practical03.c
+Experiment 3 - Area & Perimeter of Circle and Rectangle
+Topic: Symbolic Constants (#define) & Geometric Formulas
+
+Aim:
+My goal here was to calculate the area and circumference of a circle along with the area and perimeter of a rectangle using a macro constant for PI.
+
+What I Did:
+1. At the top of the file, I defined #define PI 3.14159 so I could reuse the constant value cleanly.
+2. I took the circle's radius r from the user and computed area (PI * r * r) and circumference (2 * PI * r).
+3. Next, I read the rectangle's length l and width w and printed its area (l * w) and perimeter (2 * (l + w)).
+
+What I Learned:
+Using #define makes constant values easy to read and update in one place without hardcoding numbers everywhere.

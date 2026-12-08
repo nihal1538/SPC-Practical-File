@@ -1,0 +1,13 @@
+File: practical12.c
+Experiment 12 - Fibonacci Series Generator
+Topic: Iterative Loops & Sequence Generation
+
+Aim:
+My goal was to print the first N terms of the Fibonacci series using a for loop.
+
+What I Did:
+1. I initialized the first two terms t1 = 0 and t2 = 1.
+2. Inside a for loop running n times, I printed the current term t1, calculated nextTerm = t1 + t2, and shifted the values forward (t1 = t2 and t2 = nextTerm).
+
+What I Learned:
+Updating two tracking variables inside a loop generates the Fibonacci sequence cleanly without needing an array.

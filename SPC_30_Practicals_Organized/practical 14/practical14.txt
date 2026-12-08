@@ -1,0 +1,13 @@
+File: practical14.c
+Experiment 14 - Prime Numbers in a Given Range
+Topic: User-Defined Functions & Optimized Loop Bounds
+
+Aim:
+I created a program that prints all prime numbers between a user-specified start and end range using a helper function.
+
+What I Did:
+1. I wrote a function isPrime(int num) that returns 0 for numbers <= 1 and checks divisibility from i = 2 up to i * i <= num (the square root bound).
+2. In main(), I read the start (low) and end (high) values and looped through every number in that range, printing it whenever isPrime(i) returned 1.
+
+What I Learned:
+Checking divisors only up to sqrt(num) (i * i <= num) makes prime checking much faster, and separating the logic into a function keeps main() clean.

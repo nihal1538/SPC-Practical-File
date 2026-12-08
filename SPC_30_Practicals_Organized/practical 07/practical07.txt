@@ -1,0 +1,14 @@
+File: practical07.c
+Experiment 7 - Largest Among Three Numbers
+Topic: Nested if-else Decision Making
+
+Aim:
+My aim here was to find the largest of three integers entered by the user using nested if-else statements.
+
+What I Did:
+1. I read three integers a, b, and c from the user.
+2. In the outer if (a >= b), I compared a against c to decide whether a or c is largest.
+3. In the else branch (where b > a), I compared b against c to find whether b or c is largest.
+
+What I Learned:
+Nested if-else blocks let us break down multi-variable comparisons step by step without writing overly long logical expressions.

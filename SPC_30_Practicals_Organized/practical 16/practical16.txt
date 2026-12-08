@@ -1,0 +1,14 @@
+File: practical16.c
+Experiment 16 - Pyramid Star Pattern Printing
+Topic: Nested for Loops & Row-Column Spacing
+
+Aim:
+I wrote this program to print a centered pyramid pattern of asterisks (*) for a given number of rows.
+
+What I Did:
+1. I used an outer for loop running from i = 1 to rows for each line.
+2. Inside it, the first inner loop printed (rows - i) leading spaces to center-align the stars.
+3. The second inner loop printed (2 * i - 1) asterisks on that row, followed by a newline.
+
+What I Learned:
+Pattern printing comes down to finding the math relationship between the current row number i, the number of spaces, and the number of symbols.

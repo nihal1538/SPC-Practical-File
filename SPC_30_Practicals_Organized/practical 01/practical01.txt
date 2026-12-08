@@ -1,0 +1,14 @@
+File: practical01.c
+Experiment 1 - Student Profile Input & Output
+Topic: Basic Input/Output (scanf, printf) & Format Specifiers in C
+
+Aim:
+In this program, I wanted to practice taking different types of user inputs (string with spaces, integer, and floating-point number) and printing them in a clean format.
+
+What I Did:
+1. I declared a character array name[50], an int age, and a float cgpa.
+2. To read a full name including spaces, I used scanf(" %[^\n]", name) instead of regular %s, and then used %d and %f to read the age and target CGPA.
+3. Finally, I printed the student profile using printf and formatted the CGPA to two decimal places with %.2f.
+
+What I Learned:
+Using %[^\n] inside scanf lets us read multi-word strings cleanly, and format specifiers like %.2f control decimal precision in output.

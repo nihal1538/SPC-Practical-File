@@ -1,0 +1,14 @@
+File: practical04.c
+Experiment 4 - Swapping Two Numbers (With & Without Temporary Variable)
+Topic: Variable Assignment & Arithmetic Swapping Logic
+
+Aim:
+I created this program to swap the values of two integer variables in two different ways: first using a third temporary variable, and then without using any extra variable.
+
+What I Did:
+1. After taking two integers a and b as input, I stored a in temp, assigned b to a, and put temp into b to swap them.
+2. Then I swapped them back without a third variable using arithmetic operations: a = a + b, b = a - b, and a = a - b.
+3. I printed the values after each swap to verify both methods worked.
+
+What I Learned:
+Using a temporary variable is simple and safe from overflow, while arithmetic swapping shows how values can be exchanged in-place using addition and subtraction.

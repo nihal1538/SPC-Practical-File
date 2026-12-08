@@ -1,0 +1,14 @@
+File: practical10.c
+Experiment 10 - Menu-Driven Calculator using switch-case
+Topic: switch-case Control Structure & break Statements
+
+Aim:
+I built a simple calculator using a switch-case statement to perform +, -, *, or / based on the operator chosen by the user.
+
+What I Did:
+1. I asked the user to enter an operator character (+, -, *, /) followed by two double operands a and b.
+2. I matched the operator inside switch (op) with separate case blocks for each arithmetic operation, ending every case with break so execution doesn't fall through.
+3. Inside case '/', I checked if (b != 0) to handle division by zero, and added a default case for invalid operators.
+
+What I Learned:
+A switch-case statement is cleaner than multiple if-else checks when matching a single variable against fixed menu choices, and break is required after each case.

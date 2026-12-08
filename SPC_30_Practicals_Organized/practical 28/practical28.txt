@@ -1,0 +1,14 @@
+File: practical28.c
+Experiment 28 - Array of Structures for Student Records
+Topic: struct Definition, Dot Operator (.) & Array of Structures
+
+Aim:
+My aim was to store and display multiple student records (roll number, name, and marks) using an array of structures.
+
+What I Did:
+1. I defined struct Student containing int roll, char name[50], and float marks.
+2. In main(), I declared an array struct Student s[50] and read details for n students using the dot operator (s[i].roll, s[i].name, s[i].marks).
+3. I then looped through the array to print a formatted table of all student records.
+
+What I Learned:
+Structures let us group related variables of different data types together under one record, making multi-student data easy to manage.

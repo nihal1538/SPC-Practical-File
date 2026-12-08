@@ -1,0 +1,14 @@
+File: practical20.c
+Experiment 20 - Binary Search on a Sorted Array
+Topic: Divide-and-Conquer Searching & Array Indexing
+
+Aim:
+I implemented the Binary Search algorithm in C to locate an element efficiently inside a sorted integer array.
+
+What I Did:
+1. I created a sorted array {10, 22, 35, 47, 59, 71, 88} and wrote a binarySearch() function taking the array, size, and target key.
+2. Inside a while (low <= high) loop, I computed mid = low + (high - low) / 2 and compared arr[mid] against key, narrowing the search range to the left or right half on each step.
+3. If found, the function returned the index; otherwise, it returned -1.
+
+What I Learned:
+Binary search cuts the search space in half at every step, making it much faster than linear search on sorted arrays.

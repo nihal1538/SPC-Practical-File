@@ -1,0 +1,14 @@
+File: practical13.c
+Experiment 13 - Reverse a Number & Palindrome Check
+Topic: while Loop & Digit Extraction (% 10, / 10)
+
+Aim:
+I wrote this program to reverse an integer and check whether it is a palindrome (reads the same forward and backward).
+
+What I Did:
+1. I saved the user's input in a backup variable original before modifying n.
+2. Inside a while (n != 0) loop, I extracted the last digit using rem = n % 10, appended it to rev = rev * 10 + rem, and removed the last digit with n /= 10.
+3. Finally, I compared original == rev to print whether the number is a palindrome.
+
+What I Learned:
+Combining % 10 and / 10 inside a while loop is the standard way to process digits one by one, and saving the original number beforehand is necessary for comparison.

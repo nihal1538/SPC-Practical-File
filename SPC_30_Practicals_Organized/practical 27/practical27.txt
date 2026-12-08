@@ -1,0 +1,14 @@
+File: practical27.c
+Experiment 27 - Dynamic Memory Allocation using malloc() and free()
+Topic: Heap Memory Management (<stdlib.h>)
+
+Aim:
+I wrote this program to allocate memory dynamically at runtime for N integers using malloc(), calculate their sum, and release the memory using free().
+
+What I Did:
+1. After reading n from the user, I allocated n * sizeof(int) bytes on the heap with ptr = (int *)malloc(n * sizeof(int)) and checked for NULL.
+2. I read n integers into the allocated block, added them to sum, and printed the total.
+3. Before exiting, I called free(ptr) to release the allocated memory.
+
+What I Learned:
+malloc() lets us allocate exact memory sizes at runtime based on user input, and calling free() prevents memory leaks.

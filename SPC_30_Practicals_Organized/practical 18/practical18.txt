@@ -1,0 +1,14 @@
+File: practical18.c
+Experiment 18 - Call by Value vs. Call by Reference
+Topic: Function Arguments & Pointers
+
+Aim:
+I wrote this program to observe the difference between passing arguments by value and passing them by reference (using pointers) in C.
+
+What I Did:
+1. I wrote swapByValue(int x, int y), which swaps local copies of the variables inside the function without changing the original variables in main().
+2. I also wrote swapByReference(int *x, int *y), which accepts memory addresses using pointers and swaps the actual values stored at those addresses.
+3. In main(), I called both functions on a = 10 and b = 20 and printed their values after each call.
+
+What I Learned:
+C passes arguments by value by default, so pointers must be used whenever a function needs to modify the caller's original variables.

@@ -1,0 +1,14 @@
+File: practical05.c
+Experiment 5 - Temperature Converter (Celsius <-> Fahrenheit)
+Topic: Floating-Point Expressions & Unit Conversion
+
+Aim:
+In this program, I built a two-way temperature converter that converts Celsius to Fahrenheit and Fahrenheit back to Celsius.
+
+What I Did:
+1. First, I read a Celsius value c and converted it using f = (c * 9.0 / 5.0) + 32.0.
+2. Second, I read a Fahrenheit value f and converted it back using c = (f - 32.0) * 5.0 / 9.0.
+3. I wrote 9.0 and 5.0 as floating-point literals so C performs floating-point division rather than integer division (which would turn 9/5 into 1).
+
+What I Learned:
+Writing decimal literals like 9.0 / 5.0 is essential in C formulas so fractional values are not lost during integer division.
